@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "field": 3,
+  "N": 3,
+  "size": 2,
+  "pool": [
+    {
+      "file": "pool/pool_000000.npz",
+      "rows": 81
+    }
+  ],
+  "pool_size": 81,
+  "codes": {
+    "2": [
+      {
+        "file": "M2/codes_000000.npz",
+        "rows": 8736
+      }
+    ],
+    "3": [
+      {
+        "file": "M3/codes_000000.npz",
+        "rows": 4736
+      }
+    ],
+    "4": []
+  },
+  "counts": {
+    "2": 8736,
+    "3": 4736,
+    "4": 0
+  },
+  "limited": {
+    "2": false,
+    "3": false,
+    "4": false
+  }
+}

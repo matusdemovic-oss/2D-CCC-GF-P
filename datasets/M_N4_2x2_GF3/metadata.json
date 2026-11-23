@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "field": 3,
+  "N": 4,
+  "size": 2,
+  "pool": [
+    {
+      "file": "pool/pool_000000.npz",
+      "rows": 81
+    }
+  ],
+  "pool_size": 81,
+  "codes": {
+    "2": [
+      {
+        "file": "M2/codes_000000.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M2/codes_000001.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M2/codes_000002.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M2/codes_000003.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M2/codes_000004.npz",
+        "rows": 165056
+      }
+    ],
+    "3": [
+      {
+        "file": "M3/codes_000000.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000001.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000002.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000003.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000004.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000005.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000006.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M3/codes_000007.npz",
+        "rows": 87104
+      }
+    ],
+    "4": [
+      {
+        "file": "M4/codes_000000.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M4/codes_000001.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M4/codes_000002.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M4/codes_000003.npz",
+        "rows": 1000000
+      },
+      {
+        "file": "M4/codes_000004.npz",
+        "rows": 153344
+      }
+    ]
+  },
+  "counts": {
+    "2": 4165056,
+    "3": 7087104,
+    "4": 4153344
+  },
+  "limited": {
+    "2": false,
+    "3": false,
+    "4": false
+  }
+}
