@@ -1,6 +1,6 @@
 # 2D Complete Complementary Codes over GF(p)
 
-This repository provides 2D complete complementary code (CCC) datasets over finite fields GF(p), together with a small Python reader. The stored codes can be reconstructed, displayed, independently checked for their aperiodic autocorrelation (AC) and cross-correlation (CC) properties, and exported as readable text or NumPy arrays.
+This repository provides 2D complete complementary code (CCC) datasets over finite fields GF(3), together with a small Python reader. The stored codes can be reconstructed, displayed, independently checked for their aperiodic autocorrelation (AC) and cross-correlation (CC) properties, and exported as readable text or NumPy arrays.
 
 ## Dataset layout
 
